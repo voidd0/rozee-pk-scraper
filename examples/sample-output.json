@@ -1,0 +1,62 @@
+[
+  {
+    "jobId": "2026320",
+    "title": "Flutter Developer (Mobile), 5+ Years Experience",
+    "company": "KIEF",
+    "city": "Islamabad",
+    "country": "Pakistan",
+    "jobType": "First Shift (Day)",
+    "experience": "5 Years",
+    "salaryMin": 70000,
+    "salaryMax": 70000,
+    "currency": "PKR",
+    "skills": null,
+    "description": "Full-time, on-site role in Islamabad for a mobile developer with 5+ years of experience, including 3+ years building production apps in Flut..",
+    "postedDate": "2026-12-22",
+    "applyBy": "2026-12-27",
+    "sponsored": false,
+    "url": "https://www.rozee.pk/job/joblink/flutter-developer-mobile-5-years-experience-islamabad-jobs-2026320"
+  },
+  {
+    "jobId": "2003396",
+    "title": "Java Backend Developer - WFH/ Remote-Work (5 Years Exp Needed At least)",
+    "company": "Seeka Technology",
+    "city": "All Cities",
+    "country": "Pakistan",
+    "jobType": "First Shift (Day)",
+    "experience": "3 Years",
+    "salaryMin": null,
+    "salaryMax": null,
+    "currency": "PKR",
+    "skills": null,
+    "description": "We are seeking an experienced Java Backend Developer with a minimum of five years of professional experience, specializing in backend search..",
+    "postedDate": "2026-12-01",
+    "applyBy": "2026-12-31",
+    "sponsored": false,
+    "url": "https://www.rozee.pk/job/joblink/java-backend-developer-wfh-remote-work-5-years-exp-needed-at-least-jobs-2003396"
+  },
+  {
+    "jobId": "1995256",
+    "title": "TM IOS developer 10",
+    "company": "Kombo",
+    "city": "Peshawar",
+    "country": "Pakistan",
+    "jobType": "First Shift (Day)",
+    "experience": "5 Years",
+    "salaryMin": null,
+    "salaryMax": null,
+    "currency": "PKR",
+    "skills": [
+      "IOS",
+      "Mentoring",
+      "CI-CD",
+      "testing-and-analysis",
+      "time-and-attendance"
+    ],
+    "description": "We are seeking an experienced Test Automation Lead to define, implement, and manage test automation tools, frameworks, and methodologies tha..",
+    "postedDate": "2026-11-27",
+    "applyBy": "2026-12-27",
+    "sponsored": false,
+    "url": "https://www.rozee.pk/job/joblink/tm-ios-developer-10-peshawar-jobs-1995256"
+  }
+]
